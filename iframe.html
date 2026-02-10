@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>iframe</title>
+  <style>
+    /* Fade-in animation for the banner video */
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    .banner-video {
+      display: block;
+      margin: auto;
+      width: 1300px;
+      height: 250px;
+      object-fit: cover;
+      border: none;
+      animation: fadeIn 2s ease-in;
+    }
+  </style>
+</head>
+<body bgcolor="skyblue">
+
+  <!-- Background Music -->
+  <audio autoplay loop id="bgMusic">
+    <source src="music.mp3" type="audio/mpeg">
+    Your browser does not support the audio tag.
+  </audio>
+
+  <!-- Banner Video -->
+  <video src="ihma.mp4" autoplay muted loop playsinline class="banner-video">
+    Your browser does not support the video tag.
+  </video>
+
+  <!-- Line Separator -->
+  <hr size="2" width="1000">
+
+  <!-- Marquee Text -->
+  <marquee behavior="scroll" direction="right" scrollamount="5"
+           onmouseover="this.stop();" 
+           onmouseout="this.start();">
+    Just click the <font color="red">Link</font> <font color="white">below to go to that page</font>
+  </marquee>
+
+  <!DOCTYPE html>
+<html>
+<head>
+  <title>EmpTech Website</title>
+  <style>
+    body {
+      background: linear-gradient(to bottom, #ffe6f0, #e6f7ff);
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      margin: 0;
+      padding: 0;
+      text-align: center;
+    }
+
+    /* Header with emoji ribbons */
+    .header {
+      background-color: #ff99cc;
+      padding: 20px;
+      color: white;
+      font-size: 28px;
+      font-weight: bold;
+      border-bottom: 5px solid #ff66a3;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+    }
+
+    /* Navigation bar */
+    .nav {
+      margin: 20px 0;
+    }
+    .nav a {
+      text-decoration: none;
+      color: white;
+      background: #ff66b2;
+      padding: 10px 20px;
+      margin: 0 10px;
+      border-radius: 25px;
+      font-weight: bold;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      transition: 0.3s;
+    }
+    .nav a:hover {
+      background: #ff3385;
+    }
+
+    /* Flowers with animation */
+    .flowers {
+      margin: 20px;
+      font-size: 40px;
+    }
+    .flowers span {
+      display: inline-block;
+      margin: 0 15px;
+      animation: float 3s ease-in-out infinite;
+    }
+    .flowers span:nth-child(2) {
+      animation-delay: 0.5s;
+    }
+    .flowers span:nth-child(3) {
+      animation-delay: 1s;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-15px); }
+      100% { transform: translateY(0px); }
+    }
+
+    /* Explanation box */
+    .about {
+      background: white;
+      border: 2px dashed #ff99cc;
+      border-radius: 15px;
+      margin: 30px auto;
+      padding: 20px;
+      width: 70%;
+      font-size: 18px;
+      line-height: 1.6;
+      color: #444;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 40px;
+      font-size: 14px;
+      color: #888;
+    }
+
+    /* Music Button */
+    .music-btn {
+      background-color: #ff66b2;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+      margin-bottom: 10px;
+    }
+    .music-btn:hover {
+      background-color: #ff3385;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Music Control Button -->
+  <button class="music-btn" onclick="toggleMusic()">🎵 Toggle Music</button>
+
+  <!-- Cute Header with ribbon emojis -->
+  <div class="header">
+    🎀 Welcome to My EmpTech Website 🎀
+  </div>
+
+  <!-- Animated Flower Emojis -->
+  <div class="flowers">
+    <span>🌸</span>
+    <span>💐</span>
+    <span>🌺</span>
+  </div>
+
+  <!-- Navigation Links -->
+  <div class="nav">
+    <a href="homepage.html" target="Contentframe">Homepage</a>
+    <a href="ms.html" target="Contentframe">MS Word Activity</a>
+    <a href="powerpoint.html" target="Contentframe">PowerPoint</a>
+    <a href="excel.html" target="Contentframe">Excel</a>
+    <a href="publisher.html" target="Contentframe">Publisher</a>
+    <a href="basic.html" target="Contentframe">Basic HTML Tag</a>
+    <a href="java1.html" target="Contentframe">Java Script</a>
+  </div>
+
+  <!-- About Section -->
+  <div class="about">
+    🌸 This website is part of my <b>Empowerment Technologies (EmpTech)</b> project.  
+    It showcases my activities and outputs, like creating documents in MS Word and learning HTML basics.  
+    The design is made to be <b>fun, cute, and creative</b> 🎀 — because learning technology can also be colorful and exciting!
+  </div>
+
+  <!-- Iframe for loading pages -->
+  <div>
+    <iframe name="Contentframe" width="90%" height="500px" style="border:2px solid #ffb6c1; border-radius:15px;"></iframe>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer">
+    Made with 💖🌸🎀 for EmpTech
+  </div>
+
+  <script>
+    // Music toggle button
+    const bgMusic = document.getElementById('bgMusic');
+    function toggleMusic() {
+      if (bgMusic.paused) {
+        bgMusic.play();
+        alert("🎵 Music turned on!");
+      } else {
+        bgMusic.pause();
+        alert("🔇 Music paused!");
+      }
+    }
+  </script>
+
+</body>
+</html>
